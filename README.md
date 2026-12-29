@@ -6,6 +6,19 @@ Daniel Nikolov · Autonomous Perception
 
 This experiment uses OpenCV StereoSGBM to estimate depth from rectified RGB images in the DSEC sequence `zurich_city_01_a`. LiDAR-derived reference disparity is used only for evaluation.
 
+## Video Demonstration
+
+Stereo depth estimation and LiDAR-based error evaluation
+using real-world driving data.
+
+
+
+https://github.com/user-attachments/assets/bde51c7f-9310-450d-84e6-fda1706e5b94
+
+
+
+
+
 ## Results
 
 Mean absolute error rose from **0.144 m at 5–10 m** to **3.115 m at 40–50 m**.
