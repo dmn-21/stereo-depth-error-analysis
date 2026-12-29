@@ -1,0 +1,12 @@
+jupyterlab
+ipykernel
+ipython
+ipywidgets
+numpy
+pandas
+matplotlib
+opencv-python
+scipy
+PyYAML
+tqdm
+imageio-ffmpeg
